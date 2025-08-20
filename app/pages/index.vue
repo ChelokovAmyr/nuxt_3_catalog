@@ -23,6 +23,5 @@ const foundCount = computed(() => store.filteredProducts.length)
       <ProductCard v-for="p in store.filteredProducts" :key="p.id" :product="p" />
     </div>
 
-    <ProductModal />
   </div>
 </template>

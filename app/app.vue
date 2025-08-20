@@ -1,6 +1,7 @@
 <template>
   <div>
-    <header class="p-4 flex justify-between bg-gray-200 dark:bg-gray-700">
+    <header class="p-4 flex justify-between bg-gray-200 dark:bg-black-700">
+      {{ $theme }}
       <NuxtLink to="/">Каталог</NuxtLink>
       <NuxtLink to="/cart">Корзина</NuxtLink>
       <button @click="toggleTheme">🌓</button>
